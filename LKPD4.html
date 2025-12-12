@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // lkpd 4 nomor 1
+        // let pabp = 70
+        // let mtk = 82 
+        // let dpk = 77
+
+        // const rata_rata = (pabp + mtk + dpk ) / 3
+
+        // if (rata_rata >80 && rata_rata <= 100){
+        //     console.log(`grade A`)
+        // } else if (rata_rata >75 && rata_rata <= 80){
+        //     console.log (`grade B`)
+        // } else if (rata_rata >65 && rata_rata <=75){
+        //     console.log (`grade C`)
+        // } else if (rata_rata > 45 && rata_rata<= 65){
+        //     console.log (`grade D`)
+        // } else if (rata_rata >0 && rata_rata <= 45){
+        //     console.log (`grade E`)
+        // } else {
+        //     console.log (`grade K`)
+        // }
+
+        // lkpd 4 nomor 4 //
+        // let kode = 22505197803
+        // let g = Math.floor(kode / 10000000000)
+        // let dd = Math.floor ((kode / 1000000000) % 100)
+        // let mm = Math.floor((kode / 1000000) % 100)
+        // let yyyy = Math.floor ((kode / 100) % 10000)
+        // let nn = Math.floor((kode % 1000000000) % 100)
+
+        // switch (mm){
+        //     case 1:
+        //         bulan = "Januari"
+        //     break;
+        //     case 2:
+        //         bulan = "Februari"
+        //     break;
+        //     case 3:
+        //         bulan = "maret"
+        //     break;
+        //      case 4:
+        //         bulan = "April"
+        //     break;
+        //      case 5:
+        //         bulan = "Mei"
+        //     break;
+        //      case 6:
+        //         bulan = "Juni"
+        //     break;
+        //      case 7:
+        //         bulan = "Juli"
+        //     break;
+        //      case 8:
+        //         bulan = "Agustus"
+        //     break;
+        //      case 9:
+        //         bulan = "September"
+        //     break;
+        //      case 10:
+        //         bulan = "Oktober"
+        //     break;
+        //      case 11:
+        //         bulan = "November"
+        //     break;
+        //      case 12:
+        //         bulan = "Desember"
+        //     break;
+        //     default:
+        //         bulan = "bulan tidak valid";
+        //     break;
+        // }
+        // console.log ("golongan adalah" , g)
+        // console.log ("Tanggal" , dd)
+        // console.log ("Bulan" , bulan , mm )
+        // console.log ("Tahum" , yyyy)
+        // console.log ("No Urutan Karyawan" , nn) 
+
+        // LKPD $ NO 3 //
+        let jam = 1
+        let menit = 59 
+        let detik = 59 
+
+        if (detik + 1 == 60 ) {
+            detik = 0
+            menit++;
+                if (menit == 60){
+                    menit = 0
+                    jam++;
+                        if (jam == 24){
+                            jam  = 0;
+                            menit = 0;
+                            detik = 0;
+                        }
+                }    
+        }
+        else {
+            menit++;
+        }
+        console.log (`jam : ${jam}, menit ${menit}, detik: ${detik}`)
+    </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<html>
+		<head>
+			<title>LAtihan Tambahan 1</title>
+		</head>
+<body>
+	<label>Harga 1</label>
+	<input type= "number" placeholder= "masukan harga 1" id="h1">
+	<label>Harga 1</label>
+	<input type= "number" placeholder= "masukan harga 2" id="h2">
+	<label>Harga 1</label>
+	<input type= "number" placeholder= "masukan harga 3" id="h3">
+
+<button onclick= proses() >hitung Harga</button>	
+<p id= "hasil"></p>
+
+<script>
+	function proses() {
+		let  harga1 = parseInt(document.getElementById("h1").value || 0)
+		let  harga2 = parseInt(document.getElementById("h2").value || 0)
+		let  harga3 = parseInt(document.getElementById("h3").value || 0)
+		
+		harga_A = harga1 + harga2 + harga3
+		diskon = harga_A * 0.1
+		harga_dis = harga_A - diskon
+		
+		if (harga_A > 100000){
+			document.getElementById("hasil").innerHTML = "anda harus membayar RP. " + harga_dis
+		} else {
+			document.getElementById("hasil").innerHTML = "anda harus membayar RP. " + harga_A
+		}
+	}
+</script>
+</body>
+</html>
